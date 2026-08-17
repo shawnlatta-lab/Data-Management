@@ -21,8 +21,3 @@ Samples are broken out in branches based on the subject:
 <li><a href="https://github.com/shawnlatta-lab/Data-Management/blob/Blue-KC/Insert.sql">Insert.sql</a> - The text only flat file to load the information within Sample Zip Code Work.xlsx into the database as part of data migration.</li>
 <li><a href="https://github.com/shawnlatta-lab/Data-Management/blob/Blue-KC/Sample%20Zip%20Code%20Work.xlsx">Sample Zip Code Work.xlsx</a> - This is a robust file containing the zip code data for Blue KC in Excel. This is my master file for the project. In addition to the zip codes, other information, like exceptions and plan data.</li>
 </ul>
-
-<b>Data Analysis</b>: My reviews of data.
-<ul>
-<li><a href="https://github.com/shawnlatta-lab/Data-Management/blob/Data-Analysis/Job%20Rejection%20Stats.xlsx">Job Rejection Stats.xlsx</a> - An analytical approach to seeing similarities in job rejections.</li>
-</ul>
